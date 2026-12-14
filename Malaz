@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Malaz Digital Studio</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Tahoma,Arial;
+ background:#101426;
+ color:white;
+ line-height:1.8;
+}
+header{
+ background:#171e36;
+ padding:20px;
+ text-align:center;
+ border-bottom:2px solid #d8b76a;
+}
+header h1{color:#e8cb83;margin:0}
+nav{
+ display:flex;
+ justify-content:center;
+ flex-wrap:wrap;
+ gap:18px;
+ padding:15px;
+ background:#202945;
+}
+nav a{
+ color:#f5dfa5;
+ text-decoration:none;
+}
+.hero{
+ text-align:center;
+ padding:65px 20px;
+ background:linear-gradient(135deg,#202945,#101426);
+}
+.hero h2{
+ color:#e8cb83;
+ font-size:32px;
+}
+.hero p{color:#ddd}
+section{
+ padding:45px 7%;
+}
+h2{
+ color:#e8cb83;
+ text-align:center;
+ margin-bottom:25px;
+}
+.grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+ gap:20px;
+}
+.card{
+ background:#202945;
+ padding:22px;
+ border:1px solid #b99a55;
+ border-radius:15px;
+ text-align:center;
+}
+.card h3{color:#f1d48e}
+.card p{color:#ddd}
+.btn{
+ display:inline-block;
+ background:#d8b76a;
+ color:#15192a;
+ padding:10px 20px;
+ border-radius:8px;
+ text-decoration:none;
+ margin:8px;
+ font-weight:bold;
+}
+.btn:hover{background:#f5dfa5}
+.tag{
+ color:#e8cb83;
+}
+footer{
+ background:#171e36;
+ padding:25px;
+ text-align:center;
+ color:#ddd;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Malaz Digital Studio</h1>
+<p>الإبداع الرقمي والحلول التقنية</p>
+</header>
+
+<nav>
+<a href="#about">من أنا</a>
+<a href="#services">الخدمات</a>
+<a href="#certificates">الشهادات</a>
+<a href="#excel">Excel</a>
+<a href="#reports">التقارير والجداول</a>
+<a href="#projects">مشاريعي</a>
+<a href="#contact">تواصل معي</a>
+</nav>
+
+<div class="hero">
+<h2>مرحباً بكم في Malaz Digital Studio</h2>
+<p>أنا ملاذ سليمان حسن، طالبة علوم حاسوب ومهتمة بالتكنولوجيا والتصميم الرقمي.</p>
+<p>أقدم خدمات رقمية تساعد الطلاب وأصحاب الأعمال على تنظيم أعمالهم وتطوير مشاريعهم.</p>
+<a class="btn" href="#services">اكتشف خدماتي</a>
+</div>
+
+<section id="about">
+<h2>من أنا</h2>
+<div class="card">
+<h3>Malaz Sulieman Hassan</h3>
+<p>طالبة علوم حاسوب بجامعة القرآن الكريم، المستوى الثاني.</p>
+<p>مهتمة بالبرمجة، Microsoft Office، تنظيم البيانات، والذكاء الاصطناعي.</p>
+<p>أسعى لتطوير مهاراتي وتقديم خدمات رقمية باحترافية.</p>
+</div>
+</section>
+
+<section id="services">
+<h2>خدماتي</h2>
+<div class="grid">
+
+<div class="card">
+<h3>تصميم المواقع</h3>
+<p>إنشاء وتصميم مواقع إلكترونية وصفحات تعريفية.</p>
+</div>
+
+<div class="card">
+<h3>Microsoft Excel</h3>
+<p>إنشاء الجداول وتنظيم البيانات والمعادلات الحسابية.</p>
+</div>
+
+<div class="card">
+<h3>Microsoft Word</h3>
+<p>تنسيق المستندات والسير الذاتية والتقارير.</p>
+</div>
+
+<div class="card">
+<h3>PowerPoint</h3>
+<p>إعداد العروض التقديمية بصورة منظمة وجذابة.</p>
+</div>
+
+<div class="card">
+<h3>إدخال البيانات</h3>
+<p>إدخال المعلومات وتنظيم الملفات والبيانات.</p>
+</div>
+
+<div class="card">
+<h3>التقارير</h3>
+<p>إعداد التقارير والجداول الإحصائية.</p>
+</div>
+
+</div>
+</section>
+
+<section id="certificates">
+<h2>الشهادات والدورات التدريبية</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Microsoft Office</h3>
+<p>Raed Mind Training Center</p>
+<p>26 August 2026</p>
+<p>12 Training Hours</p>
+</div>
+
+<div class="card">
+<h3>Data Entry</h3>
+<p>Alabagra Training Center</p>
+<p>25 - 30 August 2026</p>
+</div>
+
+<div class="card">
+<h3>AI & Machine Learning</h3>
+<p>Jevlena Training Center (JTC)</p>
+<p>28 August - 4 September 2026</p>
+</div>
+
+<div class="card">
+<h3>Basics of Microsoft Excel</h3>
+<p>Kayan Training Center</p>
+<p>5 - 7 August 2026</p>
+<p>20 Training Hours</p>
+</div>
+
+<div class="card">
+<h3>Cyber Security</h3>
+<p>Rio Global Training Centre</p>
+<p>20 Training Hours</p>
+</div>
+
+<div class="card">
+<h3>Cyber Security</h3>
+<p>Alafraa Training Center</p>
+<p>25 Training Hours</p>
+</div>
+
+</div>
+</section>
+
+<section id="excel">
+<h2>نماذج أعمال Excel</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>جدول درجات الطلاب</h3>
+<p>تنظيم درجات الطلاب وحساب المجموع والنسبة والتقدير تلقائياً.</p>
+<a class="btn" href="Malaz_Excel_Samples.xlsx" download>تحميل نموذج Excel</a>
+</div>
+
+<div class="card">
+<h3>جدول المصروفات</h3>
+<p>تنظيم الدخل والمصروفات وحساب الصافي.</p>
+<a class="btn" href="Malaz_Excel_Samples.xlsx" download>تحميل النموذج</a>
+</div>
+
+<div class="card">
+<h3>متابعة المهام</h3>
+<p>جدول لمتابعة المهام ومواعيد التسليم ونسبة الإنجاز.</p>
+<a class="btn" href="Malaz_Excel_Samples.xlsx" download>تحميل النموذج</a>
+</div>
+
+</div>
+</section>
+
+<section id="reports">
+<h2>التقارير والجداول</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>تقرير تنظيم البيانات</h3>
+<p>تقرير نموذجي يوضح تنظيم البيانات وتحليل النتائج.</p>
+<a class="btn" href="Malaz_Sample_Report.docx" download>تحميل التقرير</a>
+</div>
+
+<div class="card">
+<h3>الجداول الإحصائية</h3>
+<p>عرض المعلومات بصورة مرتبة تسهل قراءتها وتحليلها.</p>
+<a class="btn" href="Malaz_Excel_Samples.xlsx" download>عرض الجداول</a>
+</div>
+
+</div>
+</section>
+
+<section id="projects">
+<h2>مشاريعي الإلكترونية</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>نظام مقارنة نتائج الطلاب</h3>
+<p>مشروع إلكتروني لمقارنة نتائج الطلاب والطالبات وحساب النسب والمجاميع والإحصائيات.</p>
+
+<a class="btn"
+href="https://az0903812352-hash.github.io/Result--Compare/Result.html"
+target="_blank">
+عرض المشروع
+</a>
+
+</div>
+
+</div>
+</section>
+
+<section id="contact">
+<h2>تواصل معي</h2>
+
+<div class="card">
+<h3>Malaz Digital Studio</h3>
+<p>للطلبات والاستفسارات والتعاون في المشاريع الرقمية.</p>
+
+<p>رقم واتساب: 0903812352</p>
+
+<a class="btn"
+href="https://wa.me/249903812352"
+target="_blank">
+تواصل معي عبر واتساب
+</a>
+
+<a class="btn"
+href="tel:+249903812352">
+اتصال مباشر
+</a>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 Malaz Digital Studio</p>
+<p>Designed by Malaz Sulieman Hassan</p>
+</footer>
+
+</body>
+</html>
